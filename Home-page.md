@@ -1,2 +1,0 @@
-- [How to Generate Token for profile ?]()
-- [How to add secret to repos ?]()
